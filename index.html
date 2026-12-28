@@ -136,6 +136,8 @@
     display:inline-block;margin-top:4px;background:var(--tag-bg);color:var(--tag-ink);
     font-size:.76rem;font-weight:800;letter-spacing:.03em;padding:3px 10px;border-radius:999px;
   }
+  .tag.source{background:#fff3d6;color:#8a5a00;border:1px solid #f0c75e}
+  @media (prefers-color-scheme: dark){.tag.source{background:rgba(240,199,94,.16);color:#ffe3a1;border-color:rgba(240,199,94,.45)}}
   .card p.desc{margin:0;color:var(--muted);line-height:1.6;font-size:.96rem;font-weight:500;flex:1}
   .code-row{
     display:flex;align-items:center;gap:8px;background:var(--code-bg);
@@ -217,7 +219,8 @@
       <h1>Garapan<br><span class="ice">Bintang</span></h1>
       <p class="lead">Kumpulan garapan yang lagi kujalani: airdrop Telegram, microtask, sampai kerja freelance. Semua gratis, tinggal buka, garap pelan pelan, dan jangan lupa pakai kodeku ya.</p>
       <div class="stats">
-        <span class="stat"><b>8</b> garapan</span>
+        <span class="stat"><b>16</b> garapan</span>
+        <span class="stat"><b>9</b> dari daftar Budi</span>
         <span class="stat"><b>4</b> kode referral</span>
         <span class="stat">Tanpa iklan</span>
         <span class="stat">Gratis semua</span>
@@ -305,6 +308,8 @@
       <button class="pill" type="button" data-filter="Microtask">Microtask</button>
       <button class="pill" type="button" data-filter="Kerja">Kerja</button>
       <button class="pill" type="button" data-filter="Bot">Bot</button>
+      <button class="pill" type="button" data-filter="Bounty">Bounty</button>
+      <button class="pill" type="button" data-filter="Dari Budi">Dari Budi</button>
     </div>
   </section>
 
@@ -334,6 +339,9 @@
       <li>Jangan deposit dan jangan bayar apa pun untuk garapan gratis. Kalau diminta bayar, berhenti.</li>
       <li>Jangan pernah kasih seed phrase atau kata pemulihan dompet ke siapa pun, termasuk yang mengaku admin.</li>
       <li>Pastikan bot dan tautannya resmi. Pakai tautan dari halaman ini biar tidak nyasar ke bot palsu.</li>
+      <li><b>Earnify disebut scam, jangan daftar.</b> Namanya sengaja tidak dimasukkan ke daftar garapan.</li>
+      <li><b>Script otomasi Termux jangan ditiru.</b> Otomasi tugas bisa melanggar aturan situs dan akunmu bisa diblokir, saldo pun bisa hangus.</li>
+      <li>Garapan berlabel <b>Dari daftar Budi</b> hanya dicantumkan namanya, tanpa link referral Budi. Cari situs resminya sendiri dan cek aturan serta minimum penarikannya dulu sebelum mulai.</li>
     </ul>
   </section>
 
@@ -382,6 +390,7 @@ var GARAPAN = [
   {
     nama: "NambahCuan",
     kategori: "Microtask",
+    sumber: "Dari daftar Budi",
     deskripsi: "Microtask Indonesia yang gratis tanpa deposit. Kerjakan tugas kecil, kumpulkan saldo, lalu tarik sesuai aturan situsnya.",
     kode: "",
     tautan: "",
@@ -410,6 +419,78 @@ var GARAPAN = [
     kode: "",
     tautan: "https://t.me/QuotesLautHarianBot",
     inisial: "QL", c1: "#6366f1", c2: "#3730a3"
+  },
+  {
+    nama: "PR.SOCIAL",
+    kategori: "Microtask",
+    sumber: "Dari daftar Budi",
+    deskripsi: "Microtask tugas sosial dari daftar Budi. Bayarannya sangat kecil, jadi anggap latihan saja dan jangan berharap penghasilan besar dari tugas biasa.",
+    kode: "",
+    tautan: "",
+    inisial: "PR", c1: "#f97316", c2: "#c2410c"
+  },
+  {
+    nama: "Vboost",
+    kategori: "Microtask",
+    sumber: "Dari daftar Budi",
+    deskripsi: "Garapan tugas dari daftar Budi. Cek dulu aturan, minimum penarikan, dan cara bayarnya di situs resmi sebelum mulai. Jangan deposit.",
+    kode: "",
+    tautan: "",
+    inisial: "VB", c1: "#8b5cf6", c2: "#6d28d9"
+  },
+  {
+    nama: "Turboabonnes",
+    kategori: "Microtask",
+    sumber: "Dari daftar Budi",
+    deskripsi: "Garapan tugas dari daftar Budi. Kerjakan manual saja, jangan pakai script otomasi biar akun tidak diblokir.",
+    kode: "",
+    tautan: "",
+    inisial: "TA", c1: "#06b6d4", c2: "#0e7490"
+  },
+  {
+    nama: "FamsUpTasks",
+    kategori: "Microtask",
+    sumber: "Dari daftar Budi",
+    deskripsi: "Garapan tugas dari daftar Budi. Baca syarat tiap tugas baik baik, dan lewati tugas yang minta bayar atau data pribadi berlebihan.",
+    kode: "",
+    tautan: "",
+    inisial: "FU", c1: "#84cc16", c2: "#4d7c0f"
+  },
+  {
+    nama: "FoxiGrow",
+    kategori: "Microtask",
+    sumber: "Dari daftar Budi",
+    deskripsi: "Garapan dari daftar Budi dengan minimum penarikan 2 USDT ke wallet BEP20. Pastikan alamat wallet benar, dan jangan pernah kasih seed phrase ke siapa pun.",
+    kode: "",
+    tautan: "",
+    inisial: "FG", c1: "#eab308", c2: "#a16207"
+  },
+  {
+    nama: "Aligatoras",
+    kategori: "Microtask",
+    sumber: "Dari daftar Budi",
+    deskripsi: "Garapan tugas dari daftar Budi. Cek minimum penarikan dan bukti bayar terbaru dulu, hasil tidak dijanjikan.",
+    kode: "",
+    tautan: "",
+    inisial: "AL", c1: "#10b981", c2: "#047857"
+  },
+  {
+    nama: "Zulti",
+    kategori: "Microtask",
+    sumber: "Dari daftar Budi",
+    deskripsi: "Garapan dari daftar Budi dengan minimum penarikan 37 dolar dan verifikasi dokumen. Pikirkan baik baik sebelum kirim dokumen identitas, minimumnya tinggi.",
+    kode: "",
+    tautan: "",
+    inisial: "ZU", c1: "#64748b", c2: "#334155"
+  },
+  {
+    nama: "Make.fun",
+    kategori: "Bounty",
+    sumber: "Dari daftar Budi",
+    deskripsi: "Bounty AI agent dari daftar Budi. Baca syarat bounty dan tenggatnya dulu, kerjakan yang sesuai kemampuan, hadiah tidak dijanjikan.",
+    kode: "",
+    tautan: "",
+    inisial: "MF", c1: "#d946ef", c2: "#a21caf"
   }
 ];
 
@@ -440,12 +521,13 @@ function cardHTML(item){
     action = '<a class="open-btn" href="' + esc(item.tautan) + '" target="_blank" rel="noopener">Buka garapan ' +
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>';
   } else {
-    action = '<div class="no-link">Daftar lewat situs resmi NambahCuan</div>';
+    action = '<div class="no-link">Cari situs resminya sendiri, tanpa link referral</div>';
   }
   return '<article class="card" style="--c1:' + item.c1 + ';--c2:' + item.c2 + '">' +
     '<div class="card-head">' +
       '<div class="avatar" aria-hidden="true">' + esc(item.inisial) + '</div>' +
-      '<div><h2>' + esc(item.nama) + '</h2><span class="tag">' + esc(item.kategori) + '</span></div>' +
+      '<div><h2>' + esc(item.nama) + '</h2><span class="tag">' + esc(item.kategori) + '</span>' +
+      (item.sumber ? ' <span class="tag source">' + esc(item.sumber) + '</span>' : '') + '</div>' +
     '</div>' +
     '<p class="desc">' + esc(item.deskripsi) + '</p>' +
     codeRow + action +
@@ -455,10 +537,11 @@ function cardHTML(item){
 function render(){
   var q = searchEl.value.trim().toLowerCase();
   var hasil = GARAPAN.filter(function(item){
-    var cocokKategori = activeFilter === "semua" || item.kategori === activeFilter;
+    var cocokKategori = activeFilter === "semua" || item.kategori === activeFilter ||
+      (activeFilter === "Dari Budi" && item.sumber === "Dari daftar Budi");
     if (!cocokKategori) return false;
     if (!q) return true;
-    var hay = (item.nama + " " + item.kategori + " " + item.deskripsi + " " + item.kode).toLowerCase();
+    var hay = (item.nama + " " + item.kategori + " " + (item.sumber || "") + " " + item.deskripsi + " " + item.kode).toLowerCase();
     return q.split(/\s+/).every(function(kata){ return hay.indexOf(kata) !== -1; });
   });
   grid.innerHTML = hasil.map(cardHTML).join("");
